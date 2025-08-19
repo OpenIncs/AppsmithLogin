@@ -1,0 +1,12 @@
+WITH search as (SELECT 
+  (string_to_array(query, ' | '))[1] as query
+FROM public.feedback_events
+where created_utc >= '{{new Date(new Date().setDate(new Date().getDate()-7)).toISOString().split("T")[0]}}' and event = 'Search')
+select
+  query,
+  count(query)
+FROM search
+WHERE query IS NOT null
+group by query
+order by count(query) desc
+LIMIT 5

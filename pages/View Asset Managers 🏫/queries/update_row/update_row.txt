@@ -1,0 +1,3 @@
+{
+		"answer": "{{Input1.text}}"
+}

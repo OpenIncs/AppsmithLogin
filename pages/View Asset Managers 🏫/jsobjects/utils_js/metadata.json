@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "68731e959640cd203506f54c_bf4ec47a-8858-462e-a319-5ae9a6331e68",
+  "id": "View Asset Managers 🏫_utils_js",
+  "unpublishedCollection": {
+    "name": "utils_js",
+    "pageId": "View Asset Managers 🏫",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "supabase",
+        "value": "createClient(\"https://iuloumxlntlyctvqxwss.supabase.co\", \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1bG91bXhsbnRseWN0dnF4d3NzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIxMDYxMTMsImV4cCI6MjA2NzY4MjExM30.9Y6zAStqXiIkpA6CrAjid727I6oVlH9LvsHD_fgBVo4\")"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+SELECT * FROM public."og_companies_view"
+LIMIT {{tbl_companies.pageSize}} OFFSET {{(tbl_companies.pageNo - 1) * tbl_companies.pageSize}};

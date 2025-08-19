@@ -1,0 +1,12 @@
+WITH search as (SELECT 
+  (string_to_array(query, ' | '))[1] as query
+FROM public.feedback_events
+where event = 'Search')
+select
+  query,
+  count(query)
+FROM search
+WHERE query IS NOT null
+group by query
+order by count(query) desc
+LIMIT 5
